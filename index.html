@@ -1,0 +1,1316 @@
+```html
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- গুগল সার্চ (SEO) এর জন্য মেটা ট্যাগ -->
+    <title>গঙ্গানগর দক্ষিণপাড়া জামে মসজিদ | নামাজের সময়সূচী (Ganganagar Dakshinpara Jame Masjid)</title>
+    <meta name="description" content="গঙ্গানগর দক্ষিণপাড়া জামে মসজিদের প্রতিদিনের ৫ ওয়াক্ত নামাজ ও জুমার জামাতের নির্ধারিত সময়সূচী, আজানের সময়, সাহরি-ইফতার, লাইভ কাউন্টডাউন এবং মসজিদের জরুরি ঘোষণা।">
+    <meta name="keywords" content="গঙ্গানগর মসজিদ, গঙ্গানগর দক্ষিণপাড়া জামে মসজিদ, গঙ্গানগর জামে মসজিদ, নামাজের সময়সূচী, Ganganagar Masjid, Ganganagar Dakshinpara Jame Masjid Prayer Times">
+    <meta name="author" content="গঙ্গানগর দক্ষিণপাড়া জামে মসজিদ পরিচালনা কমিটি">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#064e3b">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="গঙ্গানগর মসজিদ">
+
+    <!-- হোয়াটসঅ্যাপ ও ফেসবুকে শেয়ার করার জন্য Open Graph মেটা ট্যাগ -->
+    <meta property="og:title" content="গঙ্গানগর দক্ষিণপাড়া জামে মসজিদ - নামাজের সময়সূচী">
+    <meta property="og:description" content="প্রতিদিনের ৫ ওয়াক্ত ও জুমার আজান-জামাতের সঠিক সময়সূচী এবং পরবর্তী ওয়াক্তের লাইভ কাউন্টডাউন দেখুন।">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="bn_BD">
+
+    <!-- গুগল সার্চে মসজিদ হিসেবে চেনার জন্য Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Mosque",
+      "name": "গঙ্গানগর দক্ষিণপাড়া জামে মসজিদ (Ganganagar Dakshinpara Jame Masjid)",
+      "description": "গঙ্গানগর দক্ষিণপাড়া জামে মসজিদের ৫ ওয়াক্ত ও জুমার নামাজের জামাতের সময়সূচী এবং মুসল্লিদের জন্য জরুরি তথ্য।",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "গঙ্গানগর",
+        "addressCountry": "BD"
+      }
+    }
+    </script>
+
+    <!-- গুগল ফন্ট: স্পষ্ট বাংলা সংখ্যার জন্য Noto Sans Bengali এবং Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans Bengali"', '"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- মসজিদের মূল ডাটা কনফিগারেশন -->
+    <script id="mosque-config" type="application/json">
+    {
+      "adminPin": "123456",
+      "mosqueName": "গঙ্গানগর দক্ষিণপাড়া জামে মসজিদ",
+      "mosqueSubtitle": "প্রতিদিনের ৫ ওয়াক্ত ও জুমার নামাজের নির্ধারিত সময়সূচী",
+      "locationText": "গঙ্গানগর, বাংলাদেশ",
+      "mapsUrl": "https://maps.google.com/?q=Ganganagar+Mosque",
+      "contactName": "মসজিদ কমিটি / ইমাম সাহেব",
+      "contactPhone": "",
+      "specialJamaatTitle": "",
+      "specialJamaatTime": "",
+      "noticeTitle": "মসজিদ কমিটির জরুরি ঘোষণা",
+      "noticeText": "মসজিদে প্রবেশের পূর্বে অনুগ্রহ করে আপনার মোবাইল ফোন সাইলেন্ট বা বন্ধ রাখুন। প্রতি শুক্রবার দুপুর ১২:৩০ মিনিটে জুমার বয়ান শুরু হয়।",
+      "lastUpdated": "৩ ডিসেম্বর ২০২৬",
+      "sunTimes": {
+        "sahriEnd": "05:09",
+        "sunrise": "06:26",
+        "sunset": "17:11",
+        "iftar": "17:13"
+      },
+      "prayers": {
+        "fajr": { "name": "ফজর", "en": "Fajr", "azan": "05:15", "jamaat": "05:45" },
+        "dhuhr": { "name": "যোহর", "en": "Dhuhr", "azan": "12:45", "jamaat": "13:15" },
+        "asr": { "name": "আসর", "en": "Asr", "azan": "15:45", "jamaat": "16:00" },
+        "maghrib": { "name": "মাগরিব", "en": "Maghrib", "azan": "17:13", "jamaat": "17:18" },
+        "isha": { "name": "এশা", "en": "Isha", "azan": "19:00", "jamaat": "19:30" },
+        "jumuah": { "name": "জুমা (শুক্রবার)", "en": "Jumu'ah", "azan": "12:45", "jamaat": "13:30" }
+      }
+    }
+    </script>
+</head>
+
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased min-h-screen flex flex-col transition-colors duration-300">
+
+    <!-- টোস্ট নোটিফিকেশন -->
+    <div id="toast-container" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none transition-all duration-300 opacity-0 translate-y-4">
+        <div class="bg-emerald-900 dark:bg-emerald-700 text-white px-5 py-3 rounded-2xl shadow-xl border border-emerald-700/50 text-sm font-medium flex items-center gap-2 whitespace-nowrap">
+            <svg class="w-5 h-5 text-amber-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            <span id="toast-text">সফলভাবে সম্পন্ন হয়েছে</span>
+        </div>
+    </div>
+
+    <!-- উপরের নেভিগেশন ও হিরো সেকশন -->
+    <header class="relative overflow-hidden bg-gradient-to-br from-emerald-950 via-emerald-900 to-teal-900 text-white pb-20 pt-5 shadow-xl rounded-b-3xl">
+        <div class="absolute inset-0 opacity-10 pointer-events-none overflow-hidden">
+            <svg class="w-full h-full object-cover" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="720" cy="60" r="140" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="720" cy="60" r="100" stroke="currentColor" stroke-width="1"/>
+                <circle cx="80" cy="340" r="180" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M0 400V340C100 340 120 260 200 260C280 260 300 340 400 340C500 340 520 220 600 220C680 220 700 340 800 340V400H0Z" fill="currentColor"/>
+            </svg>
+        </div>
+
+        <div class="relative max-w-4xl mx-auto px-4 sm:px-6">
+            <!-- টপ বার -->
+            <div class="flex items-center justify-between gap-2 mb-6">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/15 text-xs sm:text-sm text-amber-200 font-medium">
+                    <span>بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</span>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <!-- কমিটি লগইন / সময় সম্পাদনা বাটন -->
+                    <button id="open-edit-btn" type="button" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 active:scale-95 backdrop-blur-md px-3 py-2 rounded-xl border border-white/15 text-xs sm:text-sm font-medium transition cursor-pointer" title="মসজিদ কমিটির জন্য সময় ও নোটিশ পরিবর্তন">
+                        <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                        </svg>
+                        <span>সময় পরিবর্তন</span>
+                    </button>
+
+                    <!-- বয়স্ক মুসল্লিদের জন্য বড় লেখা টগল -->
+                    <button id="font-toggle-btn" type="button" class="px-2.5 py-2 bg-white/10 hover:bg-white/20 active:scale-95 backdrop-blur-md rounded-xl border border-white/15 text-xs sm:text-sm font-bold text-amber-200 transition cursor-pointer" title="লেখা বড় বা স্বাভাবিক করুন" aria-label="লেখার আকার পরিবর্তন করুন">
+                        অ+
+                    </button>
+
+                    <!-- ডার্ক/লাইট মোড টগল -->
+                    <button id="theme-toggle-btn" type="button" class="p-2 bg-white/10 hover:bg-white/20 active:scale-95 backdrop-blur-md rounded-xl border border-white/15 transition cursor-pointer" aria-label="থিম পরিবর্তন করুন">
+                        <svg id="sun-icon" class="w-5 h-5 text-amber-300 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                        <svg id="moon-icon" class="w-5 h-5 text-emerald-100" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- মসজিদের নাম ও পরিচিতি -->
+            <div class="text-center space-y-2.5">
+                <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-amber-400/15 border border-amber-300/30 mb-1 shadow-inner">
+                    <svg class="w-8 h-8 text-amber-300" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C11.4 3.4 9.5 4.6 8.3 6.1C7.4 7.2 7 8.4 7 9.5V10H17V9.5C17 8.4 16.6 7.2 15.7 6.1C14.5 4.6 12.6 3.4 12 2ZM5 11V21H9V16C9 14.3 10.3 13 12 13C13.7 13 15 14.3 15 16V21H19V11H5ZM2 13V21H4V13L3 11L2 13ZM20 13V21H22V13L21 11L20 13Z"/>
+                    </svg>
+                </div>
+
+                <h1 id="display-mosque-name" class="text-2xl sm:text-4xl font-bold tracking-tight text-white">
+                    গঙ্গানগর দক্ষিণপাড়া জামে মসজিদ
+                </h1>
+                <p id="display-mosque-subtitle" class="text-emerald-100/90 text-sm sm:text-base max-w-xl mx-auto">
+                    প্রতিদিনের ৫ ওয়াক্ত ও জুমার নামাজের নির্ধারিত সময়সূচী
+                </p>
+
+                <!-- লাইভ ঘড়ি, বাংলা ও হিজরি তারিখ -->
+                <div class="pt-3 flex flex-col sm:flex-row items-center justify-center gap-2.5 sm:gap-4 text-sm">
+                    <div class="inline-flex items-center gap-2 bg-black/25 backdrop-blur-sm px-4 py-2 rounded-2xl border border-white/10">
+                        <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span id="live-clock" class="font-bold text-base tracking-wide text-amber-200">--:--:--</span>
+                    </div>
+                    <div class="inline-flex flex-wrap items-center justify-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-2xl border border-white/10 text-emerald-50">
+                        <span id="gregorian-date">তারিখ লোড হচ্ছে...</span>
+                        <span class="text-amber-300/70">•</span>
+                        <span id="hijri-date" class="text-amber-200 font-medium">হিজরি তারিখ...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- মূল কন্টেন্ট এরিয়া -->
+    <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 -mt-12 pb-12 space-y-6 relative z-10">
+
+        <!-- পরবর্তী আজান/জামাতের স্মার্ট লাইভ কাউন্টডাউন কার্ড -->
+        <section aria-label="পরবর্তী নামাজের কাউন্টডাউন" class="bg-white dark:bg-slate-900 rounded-3xl shadow-lg border border-emerald-100 dark:border-slate-800 p-5 sm:p-6">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="text-center sm:text-left space-y-1">
+                    <div id="next-event-badge" class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 text-xs font-semibold">
+                        <span class="relative flex h-2.5 w-2.5">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-600"></span>
+                        </span>
+                        <span id="next-event-badge-text">আসন্ন জামাত</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white flex items-center justify-center sm:justify-start gap-2">
+                        <span id="next-prayer-name">লোড হচ্ছে...</span>
+                        <span id="next-prayer-time" class="text-emerald-700 dark:text-emerald-400 text-xl sm:text-2xl font-bold"></span>
+                    </h2>
+                    <p id="next-prayer-azan-note" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+                        আজান ও জামাতের সময় যাচাই করা হচ্ছে...
+                    </p>
+                </div>
+
+                <!-- কাউন্টডাউন বক্স -->
+                <div class="w-full sm:w-auto bg-gradient-to-r from-emerald-50 to-teal-50 dark:from-emerald-950/60 dark:to-teal-950/60 border border-emerald-200/70 dark:border-emerald-800/50 rounded-2xl px-5 py-3.5 text-center">
+                    <p id="countdown-label" class="text-xs font-medium text-emerald-700 dark:text-emerald-300 mb-1">জামাত শুরু হতে আর বাকি</p>
+                    <div id="countdown-timer" class="text-2xl sm:text-3xl font-bold text-emerald-900 dark:text-amber-300 tracking-wider tabular-nums">
+                        ০০ : ০০ : ০০
+                    </div>
+                    <div class="flex justify-center gap-6 text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
+                        <span>ঘণ্টা</span>
+                        <span>মিনিট</span>
+                        <span>সেকেন্ড</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- বিশেষ জামাত ব্যানার (যেমন: ঈদের জামাত বা তারাবিহ) -->
+        <section id="special-jamaat-banner" class="hidden bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 rounded-3xl shadow-md px-5 py-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5">
+                <span class="w-8 h-8 rounded-xl bg-slate-950/10 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path>
+                    </svg>
+                </span>
+                <span id="display-special-title" class="font-bold text-base sm:text-lg">বিশেষ জামাত</span>
+            </div>
+            <span id="display-special-time" class="bg-slate-950 text-amber-300 font-bold text-sm sm:text-base px-4 py-1.5 rounded-2xl">
+                সকাল ০৮:০০ মিনিট
+            </span>
+        </section>
+
+        <!-- ৫ ওয়াক্ত ও জুমার সময়সূচী সেকশন -->
+        <section aria-label="নামাজের সময়সূচী" class="bg-white dark:bg-slate-900 rounded-3xl shadow-md border border-slate-200/80 dark:border-slate-800 overflow-hidden">
+            <div class="px-5 sm:px-6 py-4 bg-slate-50/80 dark:bg-slate-800/50 border-b border-slate-200/80 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-2 h-6 bg-emerald-600 rounded-full"></span>
+                    <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">নামাজের জামাতের সময়সূচী</h3>
+                </div>
+                <span class="text-xs text-slate-500 dark:text-slate-400 bg-white dark:bg-slate-900 px-3 py-1 rounded-full border border-slate-200 dark:border-slate-700">
+                    সর্বশেষ আপডেট: <strong id="display-last-updated" class="text-slate-700 dark:text-slate-200">৩ ডিসেম্বর ২০২৬</strong>
+                </span>
+            </div>
+
+            <!-- টেবিল হেডার -->
+            <div class="grid grid-cols-12 px-4 sm:px-6 py-2.5 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400 bg-slate-100/60 dark:bg-slate-800/30 border-b border-slate-100 dark:border-slate-800">
+                <div class="col-span-4">ওয়াক্ত</div>
+                <div class="col-span-4 text-center">আজান</div>
+                <div class="col-span-4 text-right">জামাত</div>
+            </div>
+
+            <!-- ডায়নামিক নামাজের তালিকা -->
+            <div id="prayer-list-container" class="divide-y divide-slate-100 dark:divide-slate-800"></div>
+
+            <!-- সাহরি, সূর্যোদয়, সূর্যাস্ত ও ইফতারের সময় -->
+            <div class="px-5 sm:px-6 py-4 bg-amber-50/60 dark:bg-slate-800/40 border-t border-slate-100 dark:border-slate-800 grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
+                <div class="flex items-center gap-2.5 bg-white dark:bg-slate-900 p-3 rounded-2xl border border-emerald-200/60 dark:border-slate-700">
+                    <div class="w-8 h-8 rounded-xl bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 flex items-center justify-center shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-[11px] text-slate-500 dark:text-slate-400">সাহরি শেষ</p>
+                        <p id="display-sahri" class="font-bold text-slate-800 dark:text-slate-100 text-xs sm:text-sm">০৫:০৯ ভোর</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2.5 bg-white dark:bg-slate-900 p-3 rounded-2xl border border-amber-200/60 dark:border-slate-700">
+                    <div class="w-8 h-8 rounded-xl bg-amber-100 dark:bg-amber-900/40 text-amber-600 dark:text-amber-300 flex items-center justify-center shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v2m6.364 1.636l-1.414 1.414M21 12h-2M4 12H2m3.636-6.364l1.414 1.414M16 16a4 4 0 00-8 0m-4 4h16"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-[11px] text-slate-500 dark:text-slate-400">সূর্যোদয়</p>
+                        <p id="display-sunrise" class="font-bold text-slate-800 dark:text-slate-100 text-xs sm:text-sm">০৬:২৬ সকাল</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2.5 bg-white dark:bg-slate-900 p-3 rounded-2xl border border-orange-200/60 dark:border-slate-700">
+                    <div class="w-8 h-8 rounded-xl bg-orange-100 dark:bg-orange-900/40 text-orange-600 dark:text-orange-300 flex items-center justify-center shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19v-2m6.364-1.636l-1.414-1.414M21 12h-2M4 12H2m14 0a4 4 0 00-8 0m-4 4h16"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-[11px] text-slate-500 dark:text-slate-400">সূর্যাস্ত</p>
+                        <p id="display-sunset" class="font-bold text-slate-800 dark:text-slate-100 text-xs sm:text-sm">০৫:১১ সন্ধ্যা</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2.5 bg-white dark:bg-slate-900 p-3 rounded-2xl border border-teal-200/60 dark:border-slate-700">
+                    <div class="w-8 h-8 rounded-xl bg-teal-100 dark:bg-teal-900/40 text-teal-700 dark:text-teal-300 flex items-center justify-center shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-[11px] text-slate-500 dark:text-slate-400">ইফতার</p>
+                        <p id="display-iftar" class="font-bold text-slate-800 dark:text-slate-100 text-xs sm:text-sm">০৫:১৩ সন্ধ্যা</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- নোটিশ বোর্ড এবং দৈনিক হাদিস গ্রিড -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <!-- মসজিদের জরুরি ঘোষণা -->
+            <section aria-label="জরুরি ঘোষণা" class="bg-amber-50 dark:bg-amber-950/25 border border-amber-200/80 dark:border-amber-800/40 rounded-3xl p-5 sm:p-6 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <div class="w-9 h-9 rounded-xl bg-amber-500/15 text-amber-700 dark:text-amber-300 flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"></path>
+                            </svg>
+                        </div>
+                        <h3 id="display-notice-title" class="text-base sm:text-lg font-bold text-amber-950 dark:text-amber-200">
+                            মসজিদ কমিটির জরুরি ঘোষণা
+                        </h3>
+                    </div>
+                    <p id="display-notice-text" class="text-sm sm:text-base text-amber-900/90 dark:text-amber-100/85 leading-relaxed">
+                        মসজিদে প্রবেশের পূর্বে অনুগ্রহ করে আপনার মোবাইল ফোন সাইলেন্ট বা বন্ধ রাখুন।
+                    </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-amber-200/60 dark:border-amber-800/30 flex items-center justify-between text-xs text-amber-800/80 dark:text-amber-300/75">
+                    <span>নির্দেশক্রমে: মসজিদ কমিটি</span>
+                    <button id="edit-notice-shortcut" type="button" class="underline hover:text-amber-950 dark:hover:text-amber-100 cursor-pointer p-1">
+                        ঘোষণা বদলান
+                    </button>
+                </div>
+            </section>
+
+            <!-- দৈনিক হাদিস -->
+            <section aria-label="দৈনিক হাদিস" class="bg-emerald-900 dark:bg-emerald-950 text-white rounded-3xl p-5 sm:p-6 flex flex-col justify-between shadow-md border border-emerald-800">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-amber-300 bg-white/10 px-3 py-1 rounded-full">
+                            নামাজের ফজিলত
+                        </span>
+                        <button id="next-hadith-btn" type="button" class="text-xs text-emerald-200 hover:text-white bg-white/10 hover:bg-white/20 px-3 py-1.5 rounded-xl transition cursor-pointer active:scale-95">
+                            পরবর্তী হাদিস ↻
+                        </button>
+                    </div>
+                    <blockquote id="hadith-text" class="text-sm sm:text-base text-emerald-50 leading-relaxed font-medium">
+                        “জামাতের সাথে নামাজ আদায় করা একাকী নামাজ আদায়ের চেয়ে সাতাশ গুণ বেশি সওয়াবের।”
+                    </blockquote>
+                </div>
+                <p id="hadith-source" class="mt-4 pt-3 border-t border-white/10 text-xs text-amber-200/90">
+                    — সহীহ বুখারী ও মুসলিম
+                </p>
+            </section>
+        </div>
+
+        <!-- লোকেশন, যোগাযোগ ও শেয়ার সেকশন -->
+        <section aria-label="লোকেশন এবং শেয়ার" class="bg-white dark:bg-slate-900 rounded-3xl shadow-md border border-slate-200/80 dark:border-slate-800 p-5 sm:p-6">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+                <div class="flex items-start gap-3">
+                    <div class="w-11 h-11 rounded-2xl bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300 flex items-center justify-center shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">মসজিদের অবস্থান, যোগাযোগ ও শেয়ার</h3>
+                        <p id="display-location-text" class="text-sm text-slate-600 dark:text-slate-400">গঙ্গানগর, বাংলাদেশ</p>
+                        <p id="display-contact-info" class="text-xs text-emerald-700 dark:text-emerald-400 mt-0.5 hidden"></p>
+                    </div>
+                </div>
+
+                <!-- অ্যাকশন বাটনসমূহ -->
+                <div class="flex flex-wrap items-center gap-2.5 w-full md:w-auto">
+                    <a id="display-call-link" href="#" class="hidden flex-1 sm:flex-none inline-flex items-center justify-center gap-2 bg-amber-100 hover:bg-amber-200 dark:bg-amber-900/40 dark:hover:bg-amber-900/60 text-amber-900 dark:text-amber-200 font-semibold text-sm px-4 py-3 rounded-2xl transition active:scale-95">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                        </svg>
+                        <span>কল করুন</span>
+                    </a>
+
+                    <a id="display-maps-link" href="https://maps.google.com/?q=Ganganagar+Mosque" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 font-semibold text-sm px-4 py-3 rounded-2xl transition active:scale-95">
+                        <svg class="w-4 h-4 text-emerald-600 dark:text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path>
+                        </svg>
+                        <span>গুগল ম্যাপ</span>
+                    </a>
+
+                    <button id="whatsapp-share-btn" type="button" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white font-semibold text-sm px-4 py-3 rounded-2xl shadow-sm transition active:scale-95 cursor-pointer">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                        </svg>
+                        <span>হোয়াটসঅ্যাপ শেয়ার</span>
+                    </button>
+
+                    <button id="copy-timetable-btn" type="button" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm px-4 py-3 rounded-2xl shadow-sm transition active:scale-95 cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"></path>
+                        </svg>
+                        <span>কপি</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ফুটার -->
+    <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-6 mt-auto">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center space-y-2">
+            <p class="text-sm font-semibold text-slate-700 dark:text-slate-300">
+                <span id="footer-mosque-name">গঙ্গানগর দক্ষিণপাড়া জামে মসজিদ</span> — নামাজের সময়সূচী পোর্টাল
+            </p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">
+                সদকায়ে জারিয়া হিসেবে এলাকার মুসল্লিদের সুবিধার্থে তৈরি। মসজিদ কমিটির জন্য ৬ সংখ্যার পিন নম্বর দিয়ে সময় পরিবর্তনের সুবিধা রয়েছে।
+            </p>
+        </div>
+    </footer>
+
+    <!-- কমিটি পিন যাচাই মোডাল -->
+    <div id="pin-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+        <div class="bg-white dark:bg-slate-900 w-full max-w-sm rounded-3xl shadow-2xl border border-slate-200 dark:border-slate-800 overflow-hidden">
+            <div class="px-6 py-4 bg-emerald-900 text-white flex items-center justify-between">
+                <h3 class="text-base font-bold">মসজিদ কমিটি যাচাই</h3>
+                <button id="close-pin-btn" type="button" class="p-1.5 rounded-xl bg-white/10 hover:bg-white/20 transition cursor-pointer" aria-label="বন্ধ করুন">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <form id="pin-form" class="p-6 space-y-4">
+                <p class="text-sm text-slate-600 dark:text-slate-300">
+                    সময়সূচী বা ঘোষণা পরিবর্তন করতে কমিটির ৬ সংখ্যার পিন নম্বর দিন <span class="text-xs text-emerald-700 dark:text-emerald-400 font-semibold">(ডিফল্ট পিন: 123456)</span>:
+                </p>
+                <div>
+                    <input id="input-pin-code" type="password" inputmode="numeric" maxlength="6" placeholder="******" required class="w-full text-center text-2xl tracking-[0.4em] font-bold px-4 py-3 rounded-2xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    <p id="pin-error-msg" class="text-xs text-red-600 dark:text-red-400 mt-1.5 hidden">৬ সংখ্যার পিন নম্বরটি সঠিক হয়নি। আবার চেষ্টা করুন।</p>
+                </div>
+                <button type="submit" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-bold py-3 rounded-2xl transition active:scale-95 cursor-pointer">
+                    প্রবেশ করুন
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- সময় ও তথ্য সম্পাদনা মোডাল -->
+    <div id="edit-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm overflow-y-auto">
+        <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl shadow-2xl border border-slate-200 dark:border-slate-800 my-auto max-h-[90vh] flex flex-col overflow-hidden">
+            <div class="px-6 py-4 bg-emerald-900 text-white flex items-center justify-between shrink-0">
+                <div>
+                    <h3 class="text-lg font-bold">মসজিদের সময়সূচী ও তথ্য পরিবর্তন করুন</h3>
+                    <p class="text-xs text-emerald-200">পরিবর্তন করে নিচের “কোড দেখুন ও কপি করুন” বাটনে চাপ দিয়ে কোড কপি করুন</p>
+                </div>
+                <button id="close-modal-btn" type="button" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 transition cursor-pointer" aria-label="বন্ধ করুন">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <form id="edit-form" class="p-5 sm:p-6 overflow-y-auto space-y-5 text-sm">
+                <!-- সাধারণ তথ্য -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">মসজিদের নাম</label>
+                        <input id="input-mosque-name" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">ঠিকানা</label>
+                        <input id="input-location" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">গুগল ম্যাপের লিংক</label>
+                        <input id="input-maps-url" type="url" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">নতুন কমিটি পিন (৬ সংখ্যা)</label>
+                        <input id="input-new-pin" type="text" inputmode="numeric" minlength="6" maxlength="6" placeholder="123456" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">যোগাযোগের নাম/পদবি (ঐচ্ছিক)</label>
+                        <input id="input-contact-name" type="text" placeholder="যেমন: ইমাম সাহেব" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">মোবাইল নম্বর (ঐচ্ছিক)</label>
+                        <input id="input-contact-phone" type="tel" placeholder="যেমন: 017XXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                </div>
+
+                <!-- নামাজের সময়সূচী ইনপুট -->
+                <div class="space-y-3">
+                    <h4 class="font-bold text-emerald-800 dark:text-emerald-400 border-b border-slate-200 dark:border-slate-800 pb-1.5">
+                        ৫ ওয়াক্ত ও জুমার সময় (আজান ও জামাত)
+                    </h4>
+                    <div id="edit-prayers-fields" class="space-y-2.5"></div>
+                </div>
+
+                <!-- সাহরি, সূর্যোদয়, সূর্যাস্ত ও ইফতার -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                    <div>
+                        <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">সাহরি শেষ</label>
+                        <input id="input-sahri" type="time" required class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">সূর্যোদয়</label>
+                        <input id="input-sunrise" type="time" required class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">সূর্যাস্ত</label>
+                        <input id="input-sunset" type="time" required class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">ইফতার</label>
+                        <input id="input-iftar" type="time" required class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                </div>
+
+                <!-- বিশেষ জামাত (ঐচ্ছিক - ঈদ বা তারাবিহ) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-amber-50/70 dark:bg-slate-800/60 p-3.5 rounded-2xl border border-amber-200/60 dark:border-slate-700">
+                    <div>
+                        <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">বিশেষ জামাতের নাম (ঐচ্ছিক)</label>
+                        <input id="input-special-title" type="text" placeholder="যেমন: পবিত্র ঈদুল ফিতরের জামাত" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">বিশেষ জামাতের সময় (ঐচ্ছিক)</label>
+                        <input id="input-special-time" type="text" placeholder="যেমন: সকাল ০৮:০০ মিনিট" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    </div>
+                </div>
+
+                <!-- জরুরি ঘোষণা -->
+                <div>
+                    <label class="block font-semibold mb-1 text-slate-700 dark:text-slate-300">জরুরি ঘোষণা (নোটিশ)</label>
+                    <textarea id="input-notice-text" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+                </div>
+
+                <!-- অ্যাকশন বাটনসমূহ -->
+                <div class="pt-3 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row flex-wrap gap-2.5 justify-between items-stretch sm:items-center">
+                    <button id="reset-config-btn" type="button" class="inline-flex items-center justify-center gap-1.5 bg-slate-200 hover:bg-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-semibold px-4 py-3 rounded-2xl transition active:scale-95 cursor-pointer text-xs sm:text-sm">
+                        <span>রিসেট করুন</span>
+                    </button>
+                    <div class="flex flex-col sm:flex-row flex-wrap gap-2.5 justify-end">
+                        <button id="open-export-code-btn" type="button" class="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-4 py-3 rounded-2xl transition active:scale-95 cursor-pointer">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                            </svg>
+                            <span>কোড দেখুন ও কপি করুন</span>
+                        </button>
+                        <button type="submit" class="inline-flex items-center justify-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-5 py-3 rounded-2xl transition active:scale-95 cursor-pointer">
+                            <span>সংরক্ষণ করুন</span>
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- কোড দেখুন ও কপি করার মোডাল -->
+    <div id="export-code-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
+        <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl shadow-2xl border border-slate-200 dark:border-slate-800 max-h-[88vh] flex flex-col overflow-hidden">
+            <div class="px-6 py-4 bg-emerald-900 text-white flex items-center justify-between shrink-0">
+                <div>
+                    <h3 class="text-base sm:text-lg font-bold">আপডেট করা সম্পূর্ণ index.html কোড</h3>
+                    <p class="text-xs text-emerald-200">নিচের সবুজ বাটনে চাপ দিয়ে কোড কপি করে GitHub-এ পেস্ট করুন</p>
+                </div>
+                <button id="close-export-code-btn" type="button" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 transition cursor-pointer" aria-label="বন্ধ করুন">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="p-5 space-y-4 flex-1 flex flex-col overflow-hidden">
+                <textarea id="export-html-textarea" readonly class="w-full flex-1 min-h-[240px] p-3.5 rounded-2xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-xs font-mono text-slate-800 dark:text-emerald-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 resize-none"></textarea>
+                <div class="flex flex-col sm:flex-row gap-2.5 justify-end shrink-0">
+                    <button id="copy-export-html-btn" type="button" class="inline-flex items-center justify-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-5 py-3 rounded-2xl transition active:scale-95 cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"></path>
+                        </svg>
+                        <span>সম্পূর্ণ কোড কপি করুন</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- জাভাস্ক্রিপ্ট লজিক -->
+    <script>
+        (function () {
+            'use strict';
+
+            const STORAGE_KEY = 'ganganagar_masjid_config_v6';
+            const THEME_KEY = 'ganganagar_masjid_theme';
+            const FONT_KEY = 'ganganagar_masjid_large_font';
+            const PRAYER_KEYS = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha', 'jumuah'];
+
+            const HADITH_LIST = [
+                {
+                    text: '“জামাতের সাথে নামাজ আদায় করা একাকী নামাজ আদায়ের চেয়ে সাতাশ গুণ বেশি সওয়াবের।”',
+                    source: '— সহীহ বুখারী ও মুসলিম'
+                },
+                {
+                    text: '“যে ব্যক্তি ফজর ও আসরের নামাজ সময়মতো আদায় করবে, সে জান্নাতে প্রবেশ করবে।”',
+                    source: '— সহীহ বুখারী (৫৭৪)'
+                },
+                {
+                    text: '“যে ব্যক্তি সুন্দরভাবে অযু করে মসজিদের উদ্দেশ্যে রওনা হয়, তার প্রতিটি পদক্ষেপে একটি মর্যাদা বৃদ্ধি পায় এবং একটি গুনাহ মাফ হয়।”',
+                    source: '— সহীহ মুসলিম'
+                },
+                {
+                    text: '“কিয়ামতের দিন বান্দার সর্বপ্রথম যে আমলের হিসাব নেওয়া হবে, তা হলো নামাজ।”',
+                    source: '— সুনানে তিরমিযী'
+                }
+            ];
+
+            let currentHadithIndex = 0;
+            let currentConfig = null;
+            let toastTimer = null;
+
+            function toBengaliDigits(input) {
+                const bnDigits = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+                return String(input).replace(/\d/g, (d) => bnDigits[Number(d)]);
+            }
+
+            function normalizeDigits(input) {
+                const bnMap = { '০': '0', '১': '1', '২': '2', '৩': '3', '৪': '4', '৫': '5', '৬': '6', '৭': '7', '৮': '8', '৯': '9' };
+                return String(input).trim().replace(/[০-৯]/g, (ch) => bnMap[ch] || ch);
+            }
+
+            // সব ফোনে নির্ভুলভাবে বাংলা হিজরি তারিখ বের করার ফাংশন
+            function getHijriDateBn(date) {
+                const day = date.getDate();
+                let m = date.getMonth() + 1;
+                let y = date.getFullYear();
+                if (m < 3) {
+                    y -= 1;
+                    m += 12;
+                }
+                const a = Math.floor(y / 100);
+                const b = 2 - a + Math.floor(a / 4);
+                const jd = Math.floor(365.25 * (y + 4716)) + Math.floor(30.6001 * (m + 1)) + day + b - 1524;
+
+                const iyear = 10631 / 30;
+                const epochastro = 1948084;
+                const shift1 = 8.01 / 60;
+
+                let z = jd - epochastro;
+                const cyc = Math.floor(z / 10631);
+                z = z - 10631 * cyc;
+                const j = Math.floor((z - shift1) / iyear);
+                const iy = 30 * cyc + j;
+                z = z - Math.floor(j * iyear + shift1);
+                let im = Math.floor((z + 28.5001) / 29.5);
+                if (im === 13) im = 12;
+                const id = z - Math.floor(29.5001 * im - 29);
+
+                const hijriMonthsBn = [
+                    'মহররম', 'সফর', 'রবিউল আউয়াল', 'রবিউস সানি',
+                    'জমাদিউল আউয়াল', 'জমাদিউস সানি', 'রজব', 'শাবান',
+                    'রমজান', 'শাওয়াল', 'জিলকদ', 'জিলহজ'
+                ];
+
+                return `${toBengaliDigits(id)} ${hijriMonthsBn[im - 1]}, ${toBengaliDigits(iy)} হিজরি`;
+            }
+
+            function formatTimeBn(time24) {
+                if (!time24 || !time24.includes(':')) return '--:--';
+                const [hourStr, minStr] = time24.split(':');
+                const h = parseInt(hourStr, 10);
+                const m = parseInt(minStr, 10);
+                if (isNaN(h) || isNaN(m)) return '--:--';
+
+                let period = '';
+                if (h >= 4 && h < 6) period = 'ভোর';
+                else if (h >= 6 && h < 12) period = 'সকাল';
+                else if (h >= 12 && h < 15) period = 'দুপুর';
+                else if (h >= 15 && h < 17) period = 'বিকেল';
+                else if (h >= 17 && h < 20) period = 'সন্ধ্যা';
+                else period = 'রাত';
+
+                const h12 = h % 12 === 0 ? 12 : h % 12;
+                const formatted = `${String(h12).padStart(2, '0')}:${String(m).padStart(2, '0')}`;
+                return `${toBengaliDigits(formatted)} ${period}`;
+            }
+
+            function showToast(message) {
+                const container = document.getElementById('toast-container');
+                const textEl = document.getElementById('toast-text');
+                if (!container || !textEl) return;
+
+                textEl.textContent = message;
+                container.classList.remove('opacity-0', 'translate-y-4');
+                container.classList.add('opacity-100', 'translate-y-0');
+
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => {
+                    container.classList.add('opacity-0', 'translate-y-4');
+                    container.classList.remove('opacity-100', 'translate-y-0');
+                }, 3200);
+            }
+
+            function loadConfig() {
+                let embeddedConfig = null;
+                try {
+                    const scriptEl = document.getElementById('mosque-config');
+                    embeddedConfig = JSON.parse(scriptEl.textContent);
+                } catch (err) {}
+
+                try {
+                    const saved = localStorage.getItem(STORAGE_KEY);
+                    if (saved) {
+                        const parsed = JSON.parse(saved);
+                        if (parsed && parsed.prayers) {
+                            return Object.assign({}, embeddedConfig, parsed);
+                        }
+                    }
+                } catch (err) {}
+                return embeddedConfig;
+            }
+
+            function saveConfig(newConfig) {
+                currentConfig = newConfig;
+                try {
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(newConfig));
+                } catch (err) {}
+                const scriptEl = document.getElementById('mosque-config');
+                if (scriptEl) {
+                    scriptEl.textContent = JSON.stringify(newConfig, null, 2);
+                }
+            }
+
+            function getPrayerIcon(key) {
+                const icons = {
+                    fajr: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364-6.364l-1.414 1.414M7.05 16.95l-1.414 1.414M16 14a4 4 0 10-8 0h8z"></path></svg>`,
+                    dhuhr: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>`,
+                    asr: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v2m6.364 1.636l-1.414 1.414M20 13h-2M6 13H4m11 0a3 3 0 11-6 0 3 3 0 016 0zm-9 5h12"></path></svg>`,
+                    maghrib: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16a5 5 0 00-10 0m-4 3h18M12 7V5m4.95 4.05l1.414-1.414M7.05 9.05L5.636 7.636"></path></svg>`,
+                    isha: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>`,
+                    jumuah: `<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C11.4 3.4 9.5 4.6 8.3 6.1C7.4 7.2 7 8.4 7 9.5V10H17V9.5C17 8.4 16.6 7.2 15.7 6.1C14.5 4.6 12.6 3.4 12 2ZM5 11V21H9V16C9 14.3 10.3 13 12 13C13.7 13 15 14.3 15 16V21H19V11H5Z"/></svg>`
+                };
+                return icons[key] || icons.dhuhr;
+            }
+
+            function getDateForTime(timeStr, dayOffset = 0) {
+                const now = new Date();
+                const [h, m] = timeStr.split(':').map(Number);
+                return new Date(now.getFullYear(), now.getMonth(), now.getDate() + dayOffset, h, m, 0, 0);
+            }
+
+            function getNextEventInfo() {
+                const now = new Date();
+                const isFriday = now.getDay() === 5;
+                const dailyOrder = isFriday
+                    ? ['fajr', 'jumuah', 'asr', 'maghrib', 'isha']
+                    : ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'];
+
+                for (const key of dailyOrder) {
+                    const p = currentConfig.prayers[key];
+                    const azanDate = getDateForTime(p.azan, 0);
+                    const jamaatDate = getDateForTime(p.jamaat, 0);
+                    const jamaatEndWindow = new Date(jamaatDate.getTime() + 10 * 60 * 1000);
+
+                    if (azanDate > now) {
+                        return { eventType: 'azan', key, prayer: p, targetDate: azanDate, isTomorrow: false };
+                    }
+                    if (jamaatDate > now) {
+                        return { eventType: 'jamaat', key, prayer: p, targetDate: jamaatDate, isTomorrow: false };
+                    }
+                    if (now >= jamaatDate && now < jamaatEndWindow) {
+                        return { eventType: 'in_progress', key, prayer: p, targetDate: jamaatDate, isTomorrow: false };
+                    }
+                }
+
+                const fajr = currentConfig.prayers.fajr;
+                return {
+                    eventType: 'azan',
+                    key: 'fajr',
+                    prayer: fajr,
+                    targetDate: getDateForTime(fajr.azan, 1),
+                    isTomorrow: true
+                };
+            }
+
+            function renderPrayerList(activeKey) {
+                const container = document.getElementById('prayer-list-container');
+                if (!container) return;
+
+                const isFriday = new Date().getDay() === 5;
+                container.innerHTML = '';
+
+                PRAYER_KEYS.forEach((key) => {
+                    const p = currentConfig.prayers[key];
+                    const isNext = key === activeKey;
+                    const isJumuahRow = key === 'jumuah';
+                    const displayTitle = isJumuahRow ? 'জুমা' : p.name;
+                    const displaySub = isJumuahRow ? 'শুক্রবার' : p.en;
+
+                    const row = document.createElement('div');
+                    row.className = `grid grid-cols-12 items-center px-4 sm:px-6 py-3.5 sm:py-4 transition-colors ${
+                        isNext
+                            ? 'bg-emerald-50/90 dark:bg-emerald-950/50 border-l-4 border-emerald-600'
+                            : isJumuahRow && isFriday
+                                ? 'bg-amber-50/50 dark:bg-amber-950/20'
+                                : 'hover:bg-slate-50 dark:hover:bg-slate-800/40'
+                    }`;
+
+                    row.innerHTML = `
+                        <div class="col-span-4 flex items-center gap-2 sm:gap-3">
+                            <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl flex items-center justify-center shrink-0 ${
+                                isNext
+                                    ? 'bg-emerald-600 text-white shadow-md shadow-emerald-600/20'
+                                    : isJumuahRow
+                                        ? 'bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300'
+                                        : 'bg-slate-100 dark:bg-slate-800 text-emerald-700 dark:text-emerald-400'
+                            }">
+                                ${getPrayerIcon(key)}
+                            </div>
+                            <div class="min-w-0">
+                                <div class="flex flex-wrap items-center gap-1">
+                                    <span class="font-bold text-sm sm:text-lg text-slate-900 dark:text-white">${displayTitle}</span>
+                                    ${isNext ? '<span class="text-[9px] sm:text-[10px] font-bold bg-emerald-600 text-white px-1.5 py-0.5 rounded-full">আসন্ন</span>' : ''}
+                                </div>
+                                <span class="block text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">${displaySub}</span>
+                            </div>
+                        </div>
+
+                        <div class="col-span-4 text-center">
+                            <span class="text-xs sm:text-base font-medium text-slate-600 dark:text-slate-300 whitespace-nowrap">
+                                ${formatTimeBn(p.azan)}
+                            </span>
+                        </div>
+
+                        <div class="col-span-4 text-right">
+                            <span class="inline-block px-2.5 sm:px-3 py-1.5 rounded-xl font-bold text-xs sm:text-base whitespace-nowrap ${
+                                isNext
+                                    ? 'bg-emerald-700 text-white shadow-sm'
+                                    : 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-900 dark:text-emerald-300'
+                            }">
+                                ${formatTimeBn(p.jamaat)}
+                            </span>
+                        </div>
+                    `;
+                    container.appendChild(row);
+                });
+            }
+
+            function renderStaticInfo() {
+                document.getElementById('display-mosque-name').textContent = currentConfig.mosqueName;
+                document.getElementById('footer-mosque-name').textContent = currentConfig.mosqueName;
+                document.getElementById('display-mosque-subtitle').textContent = currentConfig.mosqueSubtitle;
+                document.getElementById('display-location-text').textContent = currentConfig.locationText;
+                document.getElementById('display-maps-link').href = currentConfig.mapsUrl || 'https://maps.google.com';
+                document.getElementById('display-notice-title').textContent = currentConfig.noticeTitle;
+                document.getElementById('display-notice-text').textContent = currentConfig.noticeText;
+                document.getElementById('display-last-updated').textContent = currentConfig.lastUpdated;
+                document.getElementById('display-sahri').textContent = formatTimeBn(currentConfig.sunTimes.sahriEnd || '05:09');
+                document.getElementById('display-sunrise').textContent = formatTimeBn(currentConfig.sunTimes.sunrise);
+                document.getElementById('display-sunset').textContent = formatTimeBn(currentConfig.sunTimes.sunset);
+                document.getElementById('display-iftar').textContent = formatTimeBn(currentConfig.sunTimes.iftar || currentConfig.sunTimes.sunset);
+                document.title = `${currentConfig.mosqueName} | নামাজের সময়সূচী`;
+
+                const phone = (currentConfig.contactPhone || '').trim();
+                const contactName = (currentConfig.contactName || 'মসজিদ কমিটি').trim();
+                const contactInfoEl = document.getElementById('display-contact-info');
+                const callLinkEl = document.getElementById('display-call-link');
+                if (phone) {
+                    contactInfoEl.textContent = `যোগাযোগ (${contactName}): ${toBengaliDigits(phone)}`;
+                    contactInfoEl.classList.remove('hidden');
+                    callLinkEl.href = `tel:${normalizeDigits(phone)}`;
+                    callLinkEl.classList.remove('hidden');
+                } else {
+                    contactInfoEl.classList.add('hidden');
+                    callLinkEl.classList.add('hidden');
+                }
+
+                const specialTitle = (currentConfig.specialJamaatTitle || '').trim();
+                const specialTime = (currentConfig.specialJamaatTime || '').trim();
+                const specialBanner = document.getElementById('special-jamaat-banner');
+                if (specialTitle && specialTime) {
+                    document.getElementById('display-special-title').textContent = specialTitle;
+                    document.getElementById('display-special-time').textContent = specialTime;
+                    specialBanner.classList.remove('hidden');
+                } else {
+                    specialBanner.classList.add('hidden');
+                }
+            }
+
+            function updateDates() {
+                const now = new Date();
+                const daysBn = ['রবিবার', 'সোমবার', 'মঙ্গলবার', 'বুধবার', 'বৃহস্পতিবার', 'শুক্রবার', 'শনিবার'];
+                const monthsBn = ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর'];
+                const gregStr = `${daysBn[now.getDay()]}, ${toBengaliDigits(now.getDate())} ${monthsBn[now.getMonth()]}, ${toBengaliDigits(now.getFullYear())}`;
+                document.getElementById('gregorian-date').textContent = gregStr;
+                document.getElementById('hijri-date').textContent = getHijriDateBn(now);
+            }
+
+            let lastActiveKey = null;
+            let lastDateStr = '';
+
+            function tickClockAndCountdown() {
+                const now = new Date();
+                const todayStr = `${now.getFullYear()}-${now.getMonth()}-${now.getDate()}`;
+                if (lastDateStr !== todayStr) {
+                    lastDateStr = todayStr;
+                    updateDates();
+                }
+
+                const h = now.getHours();
+                const m = String(now.getMinutes()).padStart(2, '0');
+                const s = String(now.getSeconds()).padStart(2, '0');
+                const h12 = String(h % 12 === 0 ? 12 : h % 12).padStart(2, '0');
+                const period = h >= 4 && h < 12 ? 'সকাল' : h >= 12 && h < 16 ? 'দুপুর' : h >= 16 && h < 18 ? 'বিকেল' : h >= 18 && h < 20 ? 'সন্ধ্যা' : 'রাত';
+                document.getElementById('live-clock').textContent = `${toBengaliDigits(`${h12}:${m}:${s}`)} ${period}`;
+
+                const nextInfo = getNextEventInfo();
+                const isInProgress = nextInfo.eventType === 'in_progress';
+                const isAzanNext = nextInfo.eventType === 'azan';
+                const targetTimeStr = isAzanNext ? nextInfo.prayer.azan : nextInfo.prayer.jamaat;
+
+                document.getElementById('next-prayer-name').textContent = nextInfo.prayer.name;
+                document.getElementById('next-prayer-time').textContent = `(${formatTimeBn(targetTimeStr)})`;
+
+                if (isInProgress) {
+                    const elapsedSec = Math.max(0, Math.floor((now.getTime() - nextInfo.targetDate.getTime()) / 1000));
+                    const eMins = String(Math.floor(elapsedSec / 60)).padStart(2, '0');
+                    const eSecs = String(elapsedSec % 60).padStart(2, '0');
+
+                    document.getElementById('next-event-badge-text').textContent = 'জামাত চলছে';
+                    document.getElementById('countdown-label').textContent = 'জামাত শুরু হয়েছে';
+                    document.getElementById('next-prayer-azan-note').textContent =
+                        `অনুগ্রহ করে মোবাইল ফোন সাইলেন্ট রাখুন ও দ্রুত কাতারে শামিল হোন।`;
+                    document.getElementById('countdown-timer').textContent = toBengaliDigits(`০০ : ${eMins} : ${eSecs}`);
+                } else {
+                    const diffMs = Math.max(0, nextInfo.targetDate.getTime() - now.getTime());
+                    const totalSec = Math.floor(diffMs / 1000);
+                    const hrs = String(Math.floor(totalSec / 3600)).padStart(2, '0');
+                    const mins = String(Math.floor((totalSec % 3600) / 60)).padStart(2, '0');
+                    const secs = String(totalSec % 60).padStart(2, '0');
+
+                    document.getElementById('next-event-badge-text').textContent = isAzanNext ? 'পরবর্তী আজান' : 'আসন্ন জামাত';
+                    document.getElementById('countdown-label').textContent = isAzanNext ? 'আজান হতে আর বাকি' : 'জামাত শুরু হতে আর বাকি';
+
+                    if (isAzanNext) {
+                        document.getElementById('next-prayer-azan-note').textContent =
+                            `${nextInfo.isTomorrow ? 'আগামীকাল ' : 'আজ '}জামাত: ${formatTimeBn(nextInfo.prayer.jamaat)} • আজানের সাথে সাথে মসজিদে আসার প্রস্তুতি নিন।`;
+                    } else {
+                        document.getElementById('next-prayer-azan-note').textContent =
+                            `আজান সম্পন্ন হয়েছে (${formatTimeBn(nextInfo.prayer.azan)}) • অনুগ্রহ করে দ্রুত জামাতে শরীক হোন।`;
+                    }
+
+                    document.getElementById('countdown-timer').textContent = toBengaliDigits(`${hrs} : ${mins} : ${secs}`);
+                }
+
+                if (lastActiveKey !== nextInfo.key) {
+                    lastActiveKey = nextInfo.key;
+                    renderPrayerList(nextInfo.key);
+                }
+            }
+
+            function buildShareMessage() {
+                const p = currentConfig.prayers;
+                const pageUrl = window.location.href.startsWith('http') ? `\n🌐 অনলাইনে দেখুন: ${window.location.href}` : '';
+                return [
+                    `🕌 *${currentConfig.mosqueName}*`,
+                    `📍 ${currentConfig.locationText}`,
+                    `📅 *নামাজের জামাতের সময়সূচী:*`,
+                    `• ফজর: আজান ${formatTimeBn(p.fajr.azan)} | জামাত ${formatTimeBn(p.fajr.jamaat)}`,
+                    `• যোহর: আজান ${formatTimeBn(p.dhuhr.azan)} | জামাত ${formatTimeBn(p.dhuhr.jamaat)}`,
+                    `• আসর: আজান ${formatTimeBn(p.asr.azan)} | জামাত ${formatTimeBn(p.asr.jamaat)}`,
+                    `• মাগরিব: আজান ${formatTimeBn(p.maghrib.azan)} | জামাত ${formatTimeBn(p.maghrib.jamaat)}`,
+                    `• এশা: আজান ${formatTimeBn(p.isha.azan)} | জামাত ${formatTimeBn(p.isha.jamaat)}`,
+                    `• জুমা (শুক্রবার): আজান ${formatTimeBn(p.jumuah.azan)} | জামাত ${formatTimeBn(p.jumuah.jamaat)}`,
+                    ``,
+                    `📢 *ঘোষণা:* ${currentConfig.noticeText}${pageUrl}`
+                ].join('\n');
+            }
+
+            function copyTimetable() {
+                const shareText = buildShareMessage().replace(/\*/g, '');
+                try {
+                    const textarea = document.createElement('textarea');
+                    textarea.value = shareText;
+                    textarea.setAttribute('readonly', '');
+                    textarea.style.position = 'fixed';
+                    textarea.style.opacity = '0';
+                    document.body.appendChild(textarea);
+                    textarea.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(textarea);
+                    showToast('নামাজের সময়সূচী কপি হয়েছে!');
+                } catch (err) {
+                    showToast('কপি করতে সমস্যা হয়েছে।');
+                }
+            }
+
+            function shareOnWhatsApp() {
+                const text = encodeURIComponent(buildShareMessage());
+                window.open(`https://wa.me/?text=${text}`, '_blank', 'noopener,noreferrer');
+            }
+
+            function openPinModal() {
+                const pinModal = document.getElementById('pin-modal');
+                const pinInput = document.getElementById('input-pin-code');
+                const errMsg = document.getElementById('pin-error-msg');
+                pinInput.value = '';
+                errMsg.classList.add('hidden');
+                pinModal.classList.remove('hidden');
+                pinModal.classList.add('flex');
+                setTimeout(() => pinInput.focus(), 50);
+            }
+
+            function closePinModal() {
+                const pinModal = document.getElementById('pin-modal');
+                pinModal.classList.add('hidden');
+                pinModal.classList.remove('flex');
+            }
+
+            function openEditModal() {
+                const modal = document.getElementById('edit-modal');
+                document.getElementById('input-mosque-name').value = currentConfig.mosqueName;
+                document.getElementById('input-location').value = currentConfig.locationText;
+                document.getElementById('input-maps-url').value = currentConfig.mapsUrl || '';
+                document.getElementById('input-new-pin').value = currentConfig.adminPin || '123456';
+                document.getElementById('input-contact-name').value = currentConfig.contactName || '';
+                document.getElementById('input-contact-phone').value = currentConfig.contactPhone || '';
+                document.getElementById('input-sahri').value = currentConfig.sunTimes.sahriEnd || '05:09';
+                document.getElementById('input-sunrise').value = currentConfig.sunTimes.sunrise;
+                document.getElementById('input-sunset').value = currentConfig.sunTimes.sunset;
+                document.getElementById('input-iftar').value = currentConfig.sunTimes.iftar || currentConfig.sunTimes.sunset;
+                document.getElementById('input-special-title').value = currentConfig.specialJamaatTitle || '';
+                document.getElementById('input-special-time').value = currentConfig.specialJamaatTime || '';
+                document.getElementById('input-notice-text').value = currentConfig.noticeText;
+
+                const fieldsContainer = document.getElementById('edit-prayers-fields');
+                fieldsContainer.innerHTML = '';
+
+                PRAYER_KEYS.forEach((key) => {
+                    const p = currentConfig.prayers[key];
+                    const row = document.createElement('div');
+                    row.className = 'grid grid-cols-12 items-center gap-2 bg-slate-50 dark:bg-slate-800/70 p-2.5 rounded-xl border border-slate-200/70 dark:border-slate-700';
+                    row.innerHTML = `
+                        <div class="col-span-4 font-bold text-slate-800 dark:text-slate-100 text-xs sm:text-sm">${p.name}</div>
+                        <div class="col-span-4">
+                            <label class="block text-[10px] text-slate-500 dark:text-slate-400">আজান</label>
+                            <input type="time" data-prayer="${key}" data-type="azan" value="${p.azan}" required class="w-full px-2 py-1.5 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs sm:text-sm">
+                        </div>
+                        <div class="col-span-4">
+                            <label class="block text-[10px] text-slate-500 dark:text-slate-400">জামাত</label>
+                            <input type="time" data-prayer="${key}" data-type="jamaat" value="${p.jamaat}" required class="w-full px-2 py-1.5 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs sm:text-sm">
+                        </div>
+                    `;
+                    fieldsContainer.appendChild(row);
+                });
+
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+
+            function closeEditModal() {
+                const modal = document.getElementById('edit-modal');
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+
+            function collectFormConfig() {
+                const enteredPin = normalizeDigits(document.getElementById('input-new-pin').value);
+                if (!/^\d{6}$/.test(enteredPin)) {
+                    showToast('কমিটি পিন অবশ্যই ৬টি সংখ্যার হতে হবে!');
+                    document.getElementById('input-new-pin').focus();
+                    return null;
+                }
+
+                const updated = JSON.parse(JSON.stringify(currentConfig));
+                updated.adminPin = enteredPin;
+                updated.mosqueName = document.getElementById('input-mosque-name').value.trim() || currentConfig.mosqueName;
+                updated.locationText = document.getElementById('input-location').value.trim() || currentConfig.locationText;
+                updated.mapsUrl = document.getElementById('input-maps-url').value.trim() || currentConfig.mapsUrl;
+
+                updated.contactName = document.getElementById('input-contact-name').value.trim();
+                updated.contactPhone = document.getElementById('input-contact-phone').value.trim();
+                updated.specialJamaatTitle = document.getElementById('input-special-title').value.trim();
+                updated.specialJamaatTime = document.getElementById('input-special-time').value.trim();
+
+                updated.sunTimes.sahriEnd = document.getElementById('input-sahri').value;
+                updated.sunTimes.sunrise = document.getElementById('input-sunrise').value;
+                updated.sunTimes.sunset = document.getElementById('input-sunset').value;
+                updated.sunTimes.iftar = document.getElementById('input-iftar').value;
+                updated.noticeText = document.getElementById('input-notice-text').value.trim();
+
+                document.querySelectorAll('#edit-prayers-fields input[type="time"]').forEach((input) => {
+                    const key = input.getAttribute('data-prayer');
+                    const type = input.getAttribute('data-type');
+                    if (updated.prayers[key] && input.value) {
+                        updated.prayers[key][type] = input.value;
+                    }
+                });
+
+                const now = new Date();
+                const monthsBn = ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর'];
+                updated.lastUpdated = `${toBengaliDigits(now.getDate())} ${monthsBn[now.getMonth()]} ${toBengaliDigits(now.getFullYear())}`;
+
+                return updated;
+            }
+
+            function buildCleanExportHtml() {
+                const updated = collectFormConfig();
+                if (!updated) return null;
+
+                saveConfig(updated);
+                renderStaticInfo();
+                lastActiveKey = null;
+                tickClockAndCountdown();
+
+                const clonedDoc = document.documentElement.cloneNode(true);
+                clonedDoc.style.fontSize = '';
+                clonedDoc.querySelectorAll('head style').forEach((styleEl) => styleEl.remove());
+
+                ['pin-modal', 'edit-modal', 'export-code-modal'].forEach((id) => {
+                    const modalEl = clonedDoc.querySelector(`#${id}`);
+                    if (modalEl) {
+                        modalEl.classList.add('hidden');
+                        modalEl.classList.remove('flex');
+                    }
+                });
+
+                const toastEl = clonedDoc.querySelector('#toast-container');
+                if (toastEl) {
+                    toastEl.classList.add('opacity-0', 'translate-y-4');
+                    toastEl.classList.remove('opacity-100', 'translate-y-0');
+                }
+
+                const exportTextarea = clonedDoc.querySelector('#export-html-textarea');
+                if (exportTextarea) {
+                    exportTextarea.textContent = '';
+                    exportTextarea.value = '';
+                }
+
+                const configScript = clonedDoc.querySelector('#mosque-config');
+                if (configScript) {
+                    configScript.textContent = '\n    ' + JSON.stringify(updated, null, 2).replace(/\n/g, '\n    ') + '\n    ';
+                }
+
+                return '<!DOCTYPE html>\n' + clonedDoc.outerHTML;
+            }
+
+            function openExportCodeModal() {
+                try {
+                    const htmlContent = buildCleanExportHtml();
+                    if (!htmlContent) return;
+
+                    closeEditModal();
+                    closePinModal();
+                    const exportModal = document.getElementById('export-code-modal');
+                    const textarea = document.getElementById('export-html-textarea');
+                    textarea.value = htmlContent;
+                    exportModal.classList.remove('hidden');
+                    exportModal.classList.add('flex');
+                } catch (err) {
+                    showToast('কোড তৈরি করতে সমস্যা হয়েছে।');
+                }
+            }
+
+            function closeExportCodeModal() {
+                const exportModal = document.getElementById('export-code-modal');
+                exportModal.classList.add('hidden');
+                exportModal.classList.remove('flex');
+            }
+
+            function copyExportHtml() {
+                const textarea = document.getElementById('export-html-textarea');
+                if (!textarea) return;
+                try {
+                    textarea.focus();
+                    textarea.select();
+                    textarea.setSelectionRange(0, textarea.value.length);
+                    document.execCommand('copy');
+                    showToast('সম্পূর্ণ index.html কোড কপি হয়েছে!');
+                } catch (err) {
+                    showToast('বক্সের ভেতর থেকে সিলেক্ট করে কপি করুন।');
+                }
+            }
+
+            function initTheme() {
+                let savedTheme = null;
+                try {
+                    savedTheme = localStorage.getItem(THEME_KEY);
+                } catch (e) {}
+                const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+                applyTheme(savedTheme ? savedTheme === 'dark' : prefersDark);
+            }
+
+            function applyTheme(isDark) {
+                const html = document.documentElement;
+                const sunIcon = document.getElementById('sun-icon');
+                const moonIcon = document.getElementById('moon-icon');
+                if (isDark) {
+                    html.classList.add('dark');
+                    sunIcon.classList.remove('hidden');
+                    moonIcon.classList.add('hidden');
+                } else {
+                    html.classList.remove('dark');
+                    sunIcon.classList.add('hidden');
+                    moonIcon.classList.remove('hidden');
+                }
+            }
+
+            function initFontSize() {
+                let isLarge = false;
+                try {
+                    isLarge = localStorage.getItem(FONT_KEY) === 'true';
+                } catch (e) {}
+                applyFontSize(isLarge);
+            }
+
+            function applyFontSize(isLarge) {
+                const btn = document.getElementById('font-toggle-btn');
+                document.documentElement.style.fontSize = isLarge ? '114%' : '';
+                if (btn) {
+                    btn.textContent = isLarge ? 'অ-' : 'অ+';
+                }
+            }
+
+            window.addEventListener('DOMContentLoaded', () => {
+                initTheme();
+                initFontSize();
+                currentConfig = loadConfig();
+                renderStaticInfo();
+                updateDates();
+                tickClockAndCountdown();
+
+                setInterval(tickClockAndCountdown, 1000);
+
+                document.getElementById('font-toggle-btn').addEventListener('click', () => {
+                    const isLargeNow = document.documentElement.style.fontSize !== '114%';
+                    applyFontSize(isLargeNow);
+                    try {
+                        localStorage.setItem(FONT_KEY, isLargeNow ? 'true' : 'false');
+                    } catch (e) {}
+                    showToast(isLargeNow ? 'লেখা বড় করা হয়েছে' : 'লেখা স্বাভাবিক করা হয়েছে');
+                });
+
+                document.getElementById('theme-toggle-btn').addEventListener('click', () => {
+                    const isDarkNow = !document.documentElement.classList.contains('dark');
+                    applyTheme(isDarkNow);
+                    try {
+                        localStorage.setItem(THEME_KEY, isDarkNow ? 'dark' : 'light');
+                    } catch (e) {}
+                });
+
+                document.getElementById('reset-config-btn').addEventListener('click', () => {
+                    try {
+                        localStorage.removeItem(STORAGE_KEY);
+                    } catch (e) {}
+                    currentConfig = loadConfig();
+                    renderStaticInfo();
+                    lastActiveKey = null;
+                    tickClockAndCountdown();
+                    closeEditModal();
+                    showToast('মূল প্রকাশিত সময়সূচীতে ফিরে এসেছে!');
+                });
+
+                document.getElementById('open-edit-btn').addEventListener('click', openPinModal);
+                document.getElementById('edit-notice-shortcut').addEventListener('click', openPinModal);
+                document.getElementById('close-pin-btn').addEventListener('click', closePinModal);
+                document.getElementById('close-modal-btn').addEventListener('click', closeEditModal);
+                document.getElementById('copy-timetable-btn').addEventListener('click', copyTimetable);
+                document.getElementById('whatsapp-share-btn').addEventListener('click', shareOnWhatsApp);
+                document.getElementById('open-export-code-btn').addEventListener('click', openExportCodeModal);
+                document.getElementById('close-export-code-btn').addEventListener('click', closeExportCodeModal);
+                document.getElementById('copy-export-html-btn').addEventListener('click', copyExportHtml);
+
+                document.getElementById('pin-modal').addEventListener('click', (e) => {
+                    if (e.target.id === 'pin-modal') closePinModal();
+                });
+
+                document.getElementById('edit-modal').addEventListener('click', (e) => {
+                    if (e.target.id === 'edit-modal') closeEditModal();
+                });
+
+                document.getElementById('export-code-modal').addEventListener('click', (e) => {
+                    if (e.target.id === 'export-code-modal') closeExportCodeModal();
+                });
+
+                document.getElementById('pin-form').addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const entered = normalizeDigits(document.getElementById('input-pin-code').value);
+                    const expected = normalizeDigits(currentConfig.adminPin || '123456');
+                    if (entered === expected) {
+                        closePinModal();
+                        openEditModal();
+                    } else {
+                        document.getElementById('pin-error-msg').classList.remove('hidden');
+                    }
+                });
+
+                document.getElementById('edit-form').addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const updated = collectFormConfig();
+                    if (!updated) return;
+
+                    saveConfig(updated);
+                    renderStaticInfo();
+                    lastActiveKey = null;
+                    tickClockAndCountdown();
+                    closeEditModal();
+                    showToast('নামাজের সময়সূচী ও তথ্য সফলভাবে সংরক্ষণ হয়েছে!');
+                });
+
+                document.getElementById('next-hadith-btn').addEventListener('click', () => {
+                    currentHadithIndex = (currentHadithIndex + 1) % HADITH_LIST.length;
+                    document.getElementById('hadith-text').textContent = HADITH_LIST[currentHadithIndex].text;
+                    document.getElementById('hadith-source').textContent = HADITH_LIST[currentHadithIndex].source;
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
+```
